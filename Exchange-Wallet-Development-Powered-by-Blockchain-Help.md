@@ -1,0 +1,1 @@
+Exchange Wallet Process should enable admin have full control over the exchange. There are fluctuations in the price of crypto coins due to the volume of trade. This needs to be monitored when you have an exchange platform. The feature that enables you to do that is an exchange engine which counterbalances your coin with others.
